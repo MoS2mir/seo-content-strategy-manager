@@ -1,0 +1,21 @@
+# WordPress Plugin Gitignore
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+
+# Ignore build directories or logs
+# node_modules/
+# vendor/
+*.log
+
+# Ignore IDE settings
+.vscode/
+.idea/
+
+# Common sensitive files
+wp-config.php
+.env
+
+# WordPress standard ignores
+*.bak
+*.swp
